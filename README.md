@@ -56,6 +56,13 @@ npm run dev
 npm run build
 ```
 
+## 📩 Contact / Licensing & Acquisition
+
+Interested in licensing, custom branding, partnerships, or acquiring **Rubik Studio 3D**?  
+📧 Email: **nguyenayres88@gmail.com**
+
+---
+
 ## 📄 License
 
 MIT License — free for personal and educational use.
